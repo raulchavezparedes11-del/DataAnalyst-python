@@ -1,7 +1,7 @@
 # DataAnalyst(Limpieza_de_datos)-python
 
 
-### Para ver el análisis completo, en conjunto con códigos y gráficos, hacer clic aquí: --> [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raulchavezparedes11-del/DataAnalyst-python/blob/main/Analisis_IMC_Regresion.ipynb)
+### Para ver el análisis completo, en conjunto con códigos y gráficos, hacer clic en el siguiente enlace:  --> [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raulchavezparedes11-del/DataAnalyst-python/blob/main/Analisis_IMC_Regresion.ipynb)
 
 # Análisis de datos con Python
 **Problema:** qué querías resolver.
