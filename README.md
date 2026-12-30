@@ -2,8 +2,7 @@
 
 # Análisis de datos con Python
 
-# Ver el análisis completo, clic aquí: -->**
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raulchavezparedes11-del/DataAnalyst-python/blob/main/Analisis_IMC_Regresion.ipynb)
+# Ver el análisis completo, clic aquí: --> [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raulchavezparedes11-del/DataAnalyst-python/blob/main/Analisis_IMC_Regresion.ipynb)
 
 **Problema:** qué querías resolver.
 
